@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trading Pro AI - Autotrading Masa Depan</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="particles-container">
+
+    <!-- Particles layer -->
+    <div class="particles" id="particles"></div>
+
+    <header class="hero">
+
+        <div class="ai-badge">
+            <span>●</span> AI-Powered Trading
+        </div>
+        <h1>Trading Otomatis dengan AI</h1>
+        <p>Maksimalkan potensi profit Anda dengan teknologi Robot Trading (EA) paling mutakhir di Indonesia.</p>
+    </header>
+
+    <div class="main-container">
+        
+        <div class="content-left">
+            <div class="robot-section">
+                <div class="robot-header">
+                    <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&q=80&w=300" alt="Trading Robot AI">
+                    <div>
+                        <h2 style="margin:0">Smart Auto-Trader v5.0</h2>
+                        <div class="profit-badge">Potensi Profit 10% - 25% Per 12 jam</div>
+                    </div>
+                </div>
+                <p>Trading kini dijalankan sepenuhnya menggunakan <strong>Robot Trading (EA)</strong> yang bekerja 24/5 tanpa henti. Sistem kami menggunakan algoritma <em>Trend Following</em> dan <em>Risk Management</em> ketat untuk menjaga keamanan modal Anda.</p>
+                <ul>
+                    <li><strong>Tanpa Emosi:</strong> Robot bekerja berdasarkan data, bukan perasaan.</li>
+                    <li><strong>Disiplin:</strong> Eksekusi Stop Loss & Take Profit otomatis.</li>
+                    <li><strong>Transparan:</strong> Pantau hasil trading secara real-time di HP Anda.</li>
+                </ul>
+            </div>
+
+            <div class="trading-list">
+                <h3 style="margin-top:0">Pantau Harga Real-Time</h3>
+                <table>
+                    <thead>
+                        <tr><th>INSTRUMEN</th><th>HARGA</th><th>STATUS</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Gold (XAU/USD)</td><td>2034.45</td><td style="color:var(--success-green)">BUYING</td></tr>
+                        <tr><td>Nasdaq (NAS100)</td><td>17850.20</td><td style="color:var(--success-green)">STABLE</td></tr>
+                        <tr><td>EUR/USD</td><td>1.0825</td><td style="color: #ef4444;">WAITING</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <section class="pricing-section">
+                <h3>Paket Robot Trading</h3>
+                <div class="pricing-cards">
+                    <div class="pricing-card" >
+                        <h4>Newbie</h4>
+                        <div class="price">Rp 100.000</div>
+                        <ul class="features">
+                            <li>Akses 1 Robot Trading</li>
+                            <li>Profit 20.000/24 jam</li>
+                            <li>Monitoring Real-Time</li>
+                            <li>Dukungan Email dan WhatsApp</li>
+                            <li>Akun Real</li>
+                            <li>Laporan Harian</li>
+                        </ul>
+                        <button class="btn-pricing" onclick="window.location.href='robot-access.html'">Pilih Paket</button>
+                    </div>
+                    <div class="pricing-card" >
+                        <h4>Basic</h4>
+                        <div class="price">Rp 200.000</div>
+                        <ul class="features">
+                            <li>Akses 1 Robot Trading</li>
+                            <li>Profit 35.000/24 jam</li>
+                            <li>Monitoring Real-Time</li>
+                            <li>Dukungan Email dan WhatsApp</li>
+                            <li>Akun Real</li>
+                            <li>Laporan Harian</li>
+                        </ul>
+                        <button class="btn-pricing" onclick="window.location.href='./robot-access.html'">Pilih Paket</button>
+                    </div>
+                    <div class="pricing-card popular" >
+                        <h4>Pro</h4>
+                        <div class="price">Rp 500.000</div>
+                        <ul class="features">
+                            <li>Akses 3 Robot Trading</li>
+                            <li>Profit 90.000/24 jam</li>
+                            <li>Monitoring Real-Time</li>
+                            <li>Dukungan WhatsApp 24/7</li>
+                            <li>Akun Demo + Live</li>
+                            <li>Laporan Harian</li>
+                            <li>Diskon 20%</li>
+                        </ul>
+                        <button class="btn-pricing" onclick="window.location.href='./robot-access.html'">Pilih Paket</button>
+                    </div>
+                    <div class="pricing-card tilt-card reveal" data-reveal-delay="700">
+                        <h4>Premium</h4>
+                        <div class="price">Rp 1.500.000</div>
+                        <ul class="features">
+                            <li>Akses Semua Robot Trading</li>
+                            <li>Profit 200.000/24 jam</li>
+                            <li>Monitoring Real-Time</li>
+                            <li>Dukungan Prioritas</li>
+                            <li>Akun Demo + Live</li>
+                            <li>Laporan Harian</li>
+                            <li>Konsultasi Personal</li>
+                            <li>Diskon 35%</li>
+                        </ul>
+                        <button class="btn-pricing" onclick="window.location.href='./robot-access.html'">Pilih Paket</button>
+                    </div>
+                </div>
+            </section>
+
+            <div style="background: white; border-radius:12px; padding:15px; height:450px; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+                <div id="tradingview_chart" style="height: 100%;"></div>
+            </div>
+        </div>
+
+                 
+            <img src="https://images.unsplash.com/photo-1551288049-bbbda536339a?auto=format&fit=crop&q=80&w=400" 
+                 style="width:100%; border-radius:12px; margin-top:20px;">
+        </div>
+    </div>
+
+    <section class="legal-section">
+        <h3>Keamanan & Legalitas Terjamin</h3>
+        <p>Kami beroperasi di bawah pengawasan ketat regulator finansial Republik Indonesia.</p>
+        <div class="legal-logos">
+            <span style="font-weight: bold; font-size: 1.2rem; color: #475569;">BAPPEBTI</span>
+            <span style="font-weight: bold; font-size: 1.2rem; color: #475569;">ICDX</span>
+            <span style="font-weight: bold; font-size: 1.2rem; color: #475569;">JFX</span>
+            <span style="font-weight: bold; font-size: 1.2rem; color: #475569;">KBI</span>
+        </div>
+        
+        <a href="https://chat.whatsapp.com/CDeEdZ5cmYAD65mOBBoOgh?mode=gi_t" target="_blank" class="whatsapp-join-btn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+            Join Grup WhatsApp
+        </a>
+        
+        <p style="margin-top: 20px; font-size: 0.85rem; color: var(--text-gray);">Izin Usaha Pialang Berjangka No: 001/BAPPEBTI/SI/01/2026</p>
+    </section>
+
+    <footer>
+        <strong>Peringatan Risiko:</strong> Trading instrumen finansial mengandung risiko tinggi yang mungkin tidak cocok bagi semua investor. Penggunaan robot trading tidak menjamin keuntungan 100%. Pastikan Anda memahami risiko yang terlibat. Seluruh transaksi dilakukan melalui rekening terpisah (Segregated Account) yang diawasi oleh Lembaga Kliring Berjangka Indonesia.
+    </footer>
+
+    <script type="text/javascript" src="https://s3.tradingview.com/tv.js"></script>
+    <script type="text/javascript">
+        new TradingView.widget({
+            "autosize": true,
+            "symbol": "FX:USDIDR",
+            "interval": "H",
+            "theme": "light",
+            "style": "1",
+            "locale": "id",
+            "container_id": "tradingview_chart"
+        });
+
+        document.getElementById('tradeForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert("Terima kasih! Tim konsultan kami akan menghubungi Anda melalui WhatsApp untuk aktivasi robot.");
+        });
+    </script>
+    <script src="animations.js"></script>
+
+</body>
+</html>

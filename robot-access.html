@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dapatkan Akses Robot Trading - Trading Pro AI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="particles-container">
+
+    <!-- Particles layer -->
+    <div class="particles" id="particles"></div>
+
+    <header class="access-hero">
+        <h1>Dapatkan Akses Robot Trading Premium</h1>
+        <p>Bergabunglah dengan trader sukses yang telah mempercayai teknologi AI kami untuk mengoptimalkan profit trading mereka</p>
+    </header>
+
+    <div class="access-form-container">
+        <form class="access-form glass-card" id="robotAccessForm" action="https://formspree.io/f/xdawrlya" method="POST">
+            <h2 class="form-title reveal" data-reveal-delay="100">Formulir Akses Robot</h2>
+            <p class="form-subtitle">Isi data Anda dengan lengkap untuk mendapatkan akses eksklusif</p>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="firstName">Nama Depan *</label>
+                    <input type="text" id="firstName" name="firstName" class="neon-input" required>
+                </div>
+                <div class="form-group">
+                    <label for="lastName">Nama Belakang *</label>
+                    <input type="text" id="lastName" name="lastName" class="neon-input" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="email">Email Aktif *</label>
+                    <input type="email" id="email" name="email" class="neon-input" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Nomor WhatsApp *</label>
+                    <input type="tel" id="phone" name="phone" class="neon-input" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="experience">Jenis Paket *</label>
+                    <select id="experience" name="experience" class="neon-input" required>
+                        <option value="">Pilih Paket</option>
+                        <option value="paket 1">Newbie (Rp 100.000)</option>
+                        <option value="paket 2">Basic (Rp 200.000)</option>
+                        <option value="paket 3">Pro (Rp 500.000)</option>
+                        <option value="paket 4">Premium (Rp 1.500.000)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="investment">Modal Investasi *</label>
+                    <select id="investment" name="investment" class="neon-input" required>
+                        <option value="">Pilih range modal</option>
+                        <option value="under1m">Dibawah Rp 1 Juta</option>
+                        <option value="1-5m">Rp 1 - 5 Juta</option>
+                        <option value="5-10m">Rp 5 - 10 Juta</option>
+                        <option value="10-50m">Rp 10 - 50 Juta</option>
+                        <option value="over50m">Diatas Rp 50 Juta</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="goals">Upline / Referrer *</label>
+                <textarea id="Upline" name="Upline" class="neon-input" placeholder="Tuliskan nama Upline/Referrer Anda (jika ada)..." required></textarea>
+            </div>
+
+            <div class="checkbox-group">
+                <input type="checkbox" id="accept" name="accpet" required>
+                <label for="accept">
+                    Saya telah membaca dan menyetujui <a href="#" class="text-gradient">Syarat & Ketentuan</a> serta <a href="#" class="text-gradient">Kebijakan Privasi</a>. Saya memahami risiko trading.
+                </label>
+            </div>
+
+            <button type="submit" class="btn-access btn-pricing">Dapatkan Akses Robot Sekarang</button>
+        </form>
+    </div>
+
+    <section class="features-preview reveal" data-reveal-delay="600">
+        <h2>Yang Akan Anda Dapatkan</h2>
+        <p>Teknologi robot trading tercanggih dengan fitur premium enterprise</p>
+
+        <div class="features-grid">
+            <div class="feature-item tilt-card reveal" data-reveal-delay="100">
+                <h3>Robot AI Canggih</h3>
+                <p>Algoritma ML adaptive yang belajar real-time dari market conditions</p>
+            </div>
+            <div class="feature-item tilt-card reveal" data-reveal-delay="200">
+                <h3>Dashboard Live</h3>
+                <p>Monitor P&L, trades, equity 24/7 via mobile-responsive interface</p>
+            </div>
+            <div class="feature-item tilt-card reveal" data-reveal-delay="300">
+                <h3>Risk Auto</h3>
+                <p>Dynamic Stop Loss, position sizing, drawdown protection otomatis</p>
+            </div>
+            <div class="feature-item tilt-card reveal" data-reveal-delay="400">
+                <h3>Support VIP</h3>
+                <p>Dedicated WhatsApp 24/7 + personal account manager Pro/Premium</p>
+            </div>
+            <div class="feature-item tilt-card reveal" data-reveal-delay="500">
+                <h3>Reports Pro</h3>
+                <p>Advanced analytics, heatmaps, performance breakdowns harian</p>
+            </div>
+            <div class="feature-item tilt-card reveal" data-reveal-delay="600">
+                <h3>Multi Asset</h3>
+                <p>Forex + Gold + Index + Crypto dalam satu dashboard unified</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="reveal" data-reveal-delay="800">
+        <strong>Peringatan Risiko:</strong> Trading mengandung risiko tinggi. Tidak ada jaminan profit. Gunakan hanya modal yang siap hilang. Segregated accounts BAPPEBTI regulated.
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="animations.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const form = document.getElementById('robotAccessForm');
+            form.addEventListener('submit', function(e) {
+                const data = Object.fromEntries(new FormData(form));
+                if (Object.values(data).some(v => !v || v === '')) {
+                    e.preventDefault();
+                    alert('Lengkapi semua field *wajib!');
+                    return;
+                }
+                alert('✅ Form diterima! Tim akan hubungi via WhatsApp dalam 5 menit.');
+            });
+        });
+    </script>
+</body>
+</html>
+
